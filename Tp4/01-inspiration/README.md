@@ -14,10 +14,8 @@ Pour le projet final, je m'inspire principalement de mon projet photo de mon cou
 ici j'essayais de voir comment je pourrais faire pour imager la preparation du pain au banane 
 
 - https://tips.clip-studio.com/fr-fr/articles/3278
-<img width="370" height="800" alt="ccc7ab3d-b205-4505-a608-a50194c97a67" src="https://github.com/user-attachments/assets/837b79a4-249a-49e7-b924-247cdb54e139" />
-<img width="370" height="800" alt="556c3145-e586-464e-9d08-415f56f20cef" src="https://github.com/user-attachments/assets/53086c30-0751-4d4b-ab3b-f10793fb7983" />
-<img width="370" height="800" alt="7b5cab4f-8481-4fd8-bfc1-8d8ae60a280f" src="https://github.com/user-attachments/assets/4c845193-08a3-4636-8c8d-27bcbe828a6a" />
 
+<img width="370" height="800" alt="556c3145-e586-464e-9d08-415f56f20cef" src="https://github.com/user-attachments/assets/53086c30-0751-4d4b-ab3b-f10793fb7983" />
 
 ## source
 - https://pixabay.com/vectors/bananas-fruits-pair-yellow-bananas-311788/
