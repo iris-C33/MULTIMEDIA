@@ -13,4 +13,18 @@ Pour le projet final, je m'inspire principalement de mon projet photo de mon cou
 
 
 ## source
-- https://pixabay.com/vectors/bananas-fruits-pair-yellow-bananas-311788/ 
+- https://pixabay.com/vectors/bananas-fruits-pair-yellow-bananas-311788/
+- https://freesound.org/people/szegvari/sounds/518630/
+- https://freesound.org/people/IanLyanx/sounds/446791/
+- https://freesound.org/people/rahulsawla_/sounds/759031/
+- https://freesound.org/people/Twotrickpony/sounds/746470/
+- https://freesound.org/people/Mrthenoronha/sounds/521656/
+- https://freesound.org/people/Leoctiurs/sounds/428212/
+- https://freesound.org/people/Vrymaa/sounds/770059/
+- https://freesound.org/people/Aliedsvwyk/sounds/366467/
+- https://freesound.org/people/alexarje/sounds/721734/
+- https://freesound.org/people/alexarje/sounds/721734/
+- https://freesound.org/people/IESP/sounds/339992/
+- https://freesound.org/people/deleted_user_2104797/sounds/164468/
+- https://cmontmorency365-my.sharepoint.com/:u:/r/personal/2496462_cmontmorency_qc_ca/Documents/Fichiers%20de%20conversation%20Microsoft%20Teams/powerUp.wav?d=w01293a7b317b498aae8c130b1321382b&csf=1&web=1&e=gXAsul
+- https://freesound.org/people/PlumForestPodcast/sounds/519668/
