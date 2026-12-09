@@ -13,6 +13,7 @@ Pour le projet final, je m'inspire principalement de mon projet photo de mon cou
 <img width="600" height="800" alt="4ef37bee-81c0-4052-8d78-093b8ca4c065" src="https://github.com/user-attachments/assets/1f7cf822-f912-42e1-ba07-1c0419f3f63f" />
 ici j'essayais de voir comment je pourrais faire pour imager la preparation du pain au banane 
 
+
 - https://tips.clip-studio.com/fr-fr/articles/3278
 <img width="370" height="800" alt="556c3145-e586-464e-9d08-415f56f20cef" src="https://github.com/user-attachments/assets/53086c30-0751-4d4b-ab3b-f10793fb7983" /> je n'avais aucune notion de comment dessiner une main, donc voila je me suis inspirer d'image d'internet pour faire ceux dans mon video
 
