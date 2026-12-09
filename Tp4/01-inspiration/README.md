@@ -14,8 +14,7 @@ Pour le projet final, je m'inspire principalement de mon projet photo de mon cou
 ici j'essayais de voir comment je pourrais faire pour imager la preparation du pain au banane 
 
 - https://tips.clip-studio.com/fr-fr/articles/3278
-
-<img width="370" height="800" alt="556c3145-e586-464e-9d08-415f56f20cef" src="https://github.com/user-attachments/assets/53086c30-0751-4d4b-ab3b-f10793fb7983" />
+<img width="370" height="800" alt="556c3145-e586-464e-9d08-415f56f20cef" src="https://github.com/user-attachments/assets/53086c30-0751-4d4b-ab3b-f10793fb7983" /> je n'avais aucune notion de comment dessiner une main, donc voila je me suis inspirer d'image d'internet pour faire ceux dans mon video
 
 ## source
 - https://pixabay.com/vectors/bananas-fruits-pair-yellow-bananas-311788/
